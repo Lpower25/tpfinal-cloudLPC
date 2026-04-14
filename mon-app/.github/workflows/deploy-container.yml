@@ -26,7 +26,7 @@ jobs:
         run: docker push ${{ secrets.DOCKER_USERNAME }}/vue-app:${{ github.sha }}
 
       - name: Deploy to Azure Web App
-        uses: azure/webapps-deploy@v3
+        uses: azure/webapps-deploy@v2
         with:
           app-name: TpLinux
           publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
